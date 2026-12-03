@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+            <ImageButton
+                android:id="@+id/btnVoltar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:srcCompat="@drawable/ic_chevron_left"
+                android:contentDescription="@string/cd_voltar"
+                android:background="@drawable/bg_icon_button"
+                app:tint="@color/text_primary"
+                android:padding="9dp"
+                android:scaleType="fitCenter" />
+            <TextView
+                android:id="@+id/txtTituloEcra"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/editar_titulo"
+                android:textAppearance="@style/TextAppearance.Locus.Subtitle"
+                android:layout_weight="1"
+                android:gravity="center" />
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp" />
+        </LinearLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.TextField"
+            android:hint="@string/f_nome">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtNome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilDescricao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.TextField"
+            android:hint="@string/f_descricao"
+            android:layout_marginTop="10dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/edtDescricao"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textMultiLine"
+                android:minLines="2"
+                android:gravity="top"
+                android:textSize="14sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp">
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilPrazo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.TextField"
+                android:hint="@string/f_prazo"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                app:endIconMode="custom"
+                app:endIconDrawable="@drawable/ic_calendar">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtPrazo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:textSize="14sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilHora"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.TextField"
+                android:hint="@string/f_hora"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                app:endIconMode="custom"
+                app:endIconDrawable="@drawable/ic_clock">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtHora"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:focusable="false"
+                    android:clickable="true"
+                    android:textSize="14sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/f_prioridade"
+            android:textAppearance="@style/TextAppearance.Locus.Section"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp" />
+        <com.google.android.material.button.MaterialButtonToggleGroup
+            android:id="@+id/togglePrioridade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPrioBaixa"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Widget.Locus.ToggleButton"
+                android:text="@string/prio_baixa" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPrioMedia"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Widget.Locus.ToggleButton"
+                android:text="@string/prio_media" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPrioAlta"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Widget.Locus.ToggleButton"
+                android:text="@string/prio_alta" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/f_subtarefas"
+            android:textAppearance="@style/TextAppearance.Locus.Section"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="6dp" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvSubtarefas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="2"
+            tools:listitem="@layout/item_subtarefa" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdicionarSubtarefa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Neutral"
+            android:text="@string/adicionar_subtarefa"
+            app:icon="@drawable/ic_plus" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Primary"
+            android:text="@string/guardar_alteracoes"
+            android:layout_marginTop="16dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGuardarFocar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Outlined"
+            android:text="@string/guardar_focar"
+            android:textSize="13sp"
+            android:maxLines="2"
+            app:icon="@drawable/ic_bolt"
+            android:layout_marginTop="8dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEliminarTarefa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Text"
+            android:text="@string/eliminar_tarefa"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

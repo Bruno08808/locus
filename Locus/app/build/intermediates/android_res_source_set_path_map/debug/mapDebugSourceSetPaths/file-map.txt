@@ -1,0 +1,8 @@
+ipsantarem.bruno.locus.app-pngs-0 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\build\generated\res\pngs\debug
+ipsantarem.bruno.locus.app-updated_navigation_xml-1 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\build\generated\updated_navigation_xml\debug
+ipsantarem.bruno.locus.app-packageDebugResources-2 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+ipsantarem.bruno.locus.app-packageDebugResources-3 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+ipsantarem.bruno.locus.app-debug-4 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\build\intermediates\merged_res\debug\mergeDebugResources
+ipsantarem.bruno.locus.app-debug-5 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\src\debug\res
+ipsantarem.bruno.locus.app-main-6 C:\Users\thoma\AndroidStudioProjects\locus\Locus\app\src\main\res
+gradleHome-0 C:\Users\thoma\.gradle

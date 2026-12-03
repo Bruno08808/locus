@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="12dp">
+            <ImageButton
+                android:id="@+id/btnVoltar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:srcCompat="@drawable/ic_chevron_left"
+                android:contentDescription="@string/cd_voltar"
+                android:background="@drawable/bg_icon_button"
+                app:tint="@color/text_primary"
+                android:padding="9dp"
+                android:scaleType="fitCenter" />
+            <TextView
+                android:id="@+id/txtTituloEcra"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/concluidas_titulo"
+                android:textAppearance="@style/TextAppearance.Locus.Subtitle"
+                android:layout_weight="1"
+                android:gravity="center" />
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/txtNota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/concluidas_nota"
+            android:textAppearance="@style/TextAppearance.Locus.Caption"
+            android:layout_marginBottom="10dp" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvConcluidas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_tarefa_concluida" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

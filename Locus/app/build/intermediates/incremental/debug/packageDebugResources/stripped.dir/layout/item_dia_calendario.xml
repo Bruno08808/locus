@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="38dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:clickable="true"
+    android:focusable="true">
+    <TextView
+        android:id="@+id/txtDia"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:textAppearance="@style/TextAppearance.Locus.Body"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:background="@drawable/selector_day"
+        android:textColor="@color/day_text"
+        tools:text="24" />
+    <View
+        android:id="@+id/dotMarcado"
+        android:layout_width="4dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/bg_circle_primary"
+        android:visibility="invisible" />
+</LinearLayout>

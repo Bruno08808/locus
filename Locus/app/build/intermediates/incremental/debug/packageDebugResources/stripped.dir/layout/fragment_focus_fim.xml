@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+            <ImageButton
+                android:id="@+id/btnVoltar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:srcCompat="@drawable/ic_chevron_left"
+                android:contentDescription="@string/cd_voltar"
+                android:background="@drawable/bg_icon_button"
+                app:tint="@color/text_primary"
+                android:padding="9dp"
+                android:scaleType="fitCenter" />
+            <TextView
+                android:id="@+id/txtTituloEcra"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Locus.BodyBold"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                tools:text="Pomodoro 1 concluído" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipApps"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.Chip"
+                android:checkable="false"
+                android:clickable="false"
+                app:chipIcon="@drawable/ic_shield"
+                app:chipIconSize="16dp"
+                app:chipIconTint="@color/primary"
+                tools:text="3 apps" />
+        </LinearLayout>
+        <FrameLayout
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="6dp">
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                style="@style/Widget.Locus.Timer.Small"
+                android:progress="100"
+                android:max="100"
+                android:indeterminate="false" />
+            <ImageView
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                app:srcCompat="@drawable/ic_check"
+                app:tint="@color/primary"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no" />
+        </FrameLayout>
+        <TextView
+            android:id="@+id/txtBomTrabalho"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/fim_bom_trabalho"
+            android:textAppearance="@style/TextAppearance.Locus.Headline"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="14dp" />
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Card"
+            android:layout_marginBottom="8dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="8dp">
+                <TextView
+                    android:id="@+id/txtPassam"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Locus.Section"
+                    android:paddingStart="6dp"
+                    android:paddingTop="2dp"
+                    tools:text="Passam para o pomodoro 2" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvPassam"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:clipToPadding="false"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:itemCount="2"
+                    tools:listitem="@layout/item_checklist" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdicionarTarefas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Neutral"
+            android:text="@string/fim_adicionar_tarefas"
+            app:icon="@drawable/ic_plus" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnIniciarPausa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Primary"
+            android:layout_marginTop="14dp"
+            tools:text="Iniciar pausa · 5 min" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTerminar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Text"
+            android:text="@string/sessao_terminar"
+            android:layout_marginTop="2dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

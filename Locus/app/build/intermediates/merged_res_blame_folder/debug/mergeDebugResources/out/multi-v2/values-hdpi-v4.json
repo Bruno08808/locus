@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "ipsantarem.bruno.locus.app-mergeDebugResources-47:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\thoma\\.gradle\\caches\\9.6.0\\transforms\\2726f608b2b8363ffe340a92bc5ac1d6\\transformed\\appcompat-1.8.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

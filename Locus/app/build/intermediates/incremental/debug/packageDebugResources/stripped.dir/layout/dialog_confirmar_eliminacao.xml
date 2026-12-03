@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/surface_card"
+    android:padding="20dp">
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/conf_titulo"
+        android:textAppearance="@style/TextAppearance.Locus.Headline" />
+    <TextView
+        android:id="@+id/txtMensagem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Locus.Caption"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        tools:text="«Relatório de Bases de Dados» e as suas subtarefas serão eliminadas. Esta ação não pode ser desfeita." />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConfirmar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.Locus.Button.Light"
+        android:text="@string/conf_eliminar" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCancelar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/Widget.Locus.Button.Neutral"
+        android:text="@string/conf_cancelar"
+        android:layout_marginTop="8dp" />
+</LinearLayout>

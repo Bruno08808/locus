@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="bg">#1E252C</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="danger_tint">#24FF6B6B</color>
+    <color name="on_primary">#1E252C</color>
+    <color name="primary">#00FFFF</color>
+    <color name="primary_tint">#275158</color>
+    <color name="scrim">#BF0A0E12</color>
+    <color name="stroke">#5B6672</color>
+    <color name="stroke_soft">#995B6672</color>
+    <color name="surface_card">#2D353D</color>
+    <color name="surface_card_transparent">#002D353D</color>
+    <color name="text_primary">#F2F4F6</color>
+    <color name="text_secondary">#C9D1D9</color>
+    <string name="adicionar_subtarefa">Adicionar subtarefa</string>
+    <string name="app_name">Locus</string>
+    <string name="app_wordmark">LOCUS</string>
+    <string name="apps_bloqueadas">%1$d apps</string>
+    <string name="calendario_eventos_data">Eventos · %1$s</string>
+    <string name="calendario_ver_tarefas">Ver tarefas de %1$s (%2$d)</string>
+    <string name="card_calendario">Calendário</string>
+    <string name="card_dia">Organizador do Dia</string>
+    <string name="card_focus">Modo Focus</string>
+    <string name="card_focus_sub">Iniciar sessão</string>
+    <string name="card_tarefas">Ver Tarefas</string>
+    <string name="cd_adicionar_evento">Adicionar evento</string>
+    <string name="cd_anterior">Faixa anterior</string>
+    <string name="cd_aumentar_foco">Aumentar @string/l_foco</string>
+    <string name="cd_aumentar_pausa">Aumentar @string/l_pausa</string>
+    <string name="cd_bloquear_app">Bloquear aplicação</string>
+    <string name="cd_concluir_item">Concluir</string>
+    <string name="cd_concluir_subtarefa">Concluir subtarefa</string>
+    <string name="cd_concluir_tarefa">Concluir tarefa</string>
+    <string name="cd_diminuir_foco">Diminuir @string/l_foco</string>
+    <string name="cd_diminuir_pausa">Diminuir @string/l_pausa</string>
+    <string name="cd_eliminar_ja">Eliminar já</string>
+    <string name="cd_eliminar_subtarefa">Eliminar subtarefa</string>
+    <string name="cd_fechar">Fechar painel</string>
+    <string name="cd_mais_pomodoros">Mais pomodoros</string>
+    <string name="cd_menos_pomodoros">Menos pomodoros</string>
+    <string name="cd_mes_anterior">Mês anterior</string>
+    <string name="cd_mes_seguinte">Mês seguinte</string>
+    <string name="cd_play_pause">Reproduzir ou pausar</string>
+    <string name="cd_proxima">Faixa seguinte</string>
+    <string name="cd_remover_do_dia">Remover do dia</string>
+    <string name="cd_remover_item">Remover item</string>
+    <string name="cd_repor_tarefa">Devolver a Por fazer</string>
+    <string name="cd_voltar">Voltar</string>
+    <string name="concluidas_nota">As tarefas concluídas são eliminadas automaticamente 15 dias depois. Toca no círculo para as devolver a Por fazer ou no caixote para as eliminar já.</string>
+    <string name="concluidas_titulo">Concluídas</string>
+    <string name="conf_cancelar">Cancelar</string>
+    <string name="conf_eliminar">Eliminar</string>
+    <string name="conf_mensagem">«%1$s» e as suas subtarefas serão eliminadas. Esta ação não pode ser desfeita.</string>
+    <string name="conf_titulo">Eliminar tarefa?</string>
+    <string name="dia_adicionar">Adicionar ao dia</string>
+    <string name="dia_adicionar2">Adicionar ao dia</string>
+    <string name="dia_concluidas">%1$d/%2$d concluídas</string>
+    <string name="dia_marcado">Já marcado no calendário</string>
+    <string name="dia_para_hoje">Para hoje</string>
+    <string name="dia_titulo">Organizador do Dia</string>
+    <string name="editar_titulo">Personalizar tarefa</string>
+    <string name="eliminar_tarefa">Eliminar tarefa</string>
+    <string name="evento_guardar">Guardar evento</string>
+    <string name="evento_titulo">Novo evento</string>
+    <string name="f_data">Data</string>
+    <string name="f_descricao">Descrição</string>
+    <string name="f_descricao2">Descrição</string>
+    <string name="f_fim">Fim</string>
+    <string name="f_hora">Hora</string>
+    <string name="f_hora2">Hora</string>
+    <string name="f_inicio">Início</string>
+    <string name="f_nome">Nome</string>
+    <string name="f_prazo">Prazo</string>
+    <string name="f_prioridade">Prioridade</string>
+    <string name="f_sala">Sala</string>
+    <string name="f_subtarefas">Subtarefas</string>
+    <string name="f_tipo">Tipo</string>
+    <string name="f_titulo">Título</string>
+    <string name="f_titulo2">Título</string>
+    <string name="fim_adicionar_tarefas">Adicionar mais tarefas</string>
+    <string name="fim_bom_trabalho">Bom trabalho!</string>
+    <string name="fim_iniciar_pausa">Iniciar pausa · %1$d min</string>
+    <string name="fim_passam">Passam para o pomodoro %1$d</string>
+    <string name="fim_titulo">Pomodoro %1$d concluído</string>
+    <string name="focus_adicionar_app">Adicionar aplicação</string>
+    <string name="focus_apps">Apps a bloquear</string>
+    <string name="focus_checklist">Checklist do pomodoro</string>
+    <string name="focus_criar_manual">Criar manual</string>
+    <string name="focus_de_tarefas">De Ver Tarefas</string>
+    <string name="focus_iniciar_sessao">Iniciar sessão</string>
+    <string name="focus_n_pomodoros">Número de pomodoros</string>
+    <string name="focus_temporizador">Temporizador</string>
+    <string name="focus_titulo">Modo Focus</string>
+    <string name="guardar_alteracoes">Guardar alterações</string>
+    <string name="guardar_focar">Guardar alterações e começar a focar</string>
+    <string name="inicio_a_seguir">A seguir hoje</string>
+    <string name="inicio_titulo">Pronto para estudar?</string>
+    <string name="l_foco">Foco</string>
+    <string name="l_pausa">Pausa</string>
+    <string name="nav_calendario">Calendário</string>
+    <string name="nav_dia">Dia</string>
+    <string name="nav_foco">Foco</string>
+    <string name="nav_inicio">Início</string>
+    <string name="nav_tarefas">Tarefas</string>
+    <string name="ord_antigas">Mais antigas</string>
+    <string name="ord_prio_cresc">Prioridade crescente</string>
+    <string name="ord_prio_decresc">Prioridade decrescente</string>
+    <string name="ord_recentes">Mais recentes</string>
+    <string name="preset_25">25 / 5</string>
+    <string name="preset_50">50 / 10</string>
+    <string name="preset_90">90 min</string>
+    <string name="preset_livre">Livre</string>
+    <string name="prio_alta">Alta</string>
+    <string name="prio_baixa">Baixa</string>
+    <string name="prio_media">Média</string>
+    <string name="sessao_checklist">Checklist deste pomodoro</string>
+    <string name="sessao_comecar">Começar pomodoro</string>
+    <string name="sessao_concluir">Concluir pomodoro</string>
+    <string name="sessao_restante">restantes de %1$d min</string>
+    <string name="sessao_terminar">Terminar sessão</string>
+    <string name="sessao_titulo">Pomodoro %1$d de %2$d · Foco</string>
+    <string name="sessao_voltar">Voltar</string>
+    <string name="sheet_adicionar_titulo">Adicionar ao dia</string>
+    <string name="sheet_tarefas_titulo">Tarefas de %1$s</string>
+    <string name="spotify_a_tocar">A tocar · Spotify</string>
+    <string name="spotify_escolher">Escolher playlist</string>
+    <string name="sw_lembrete">Lembrete 1 dia antes</string>
+    <string name="sw_organizador">Mostrar no Organizador do Dia</string>
+    <string name="sw_repetir">Repetir semanalmente</string>
+    <string name="tarefas_adicionar">Adicionar tarefa</string>
+    <string name="tarefas_editar_nova">Adicionar tarefa</string>
+    <string name="tarefas_ordenar">Ordenar por</string>
+    <string name="tarefas_pendentes">%1$d pendentes</string>
+    <string name="tarefas_titulo">Tarefas</string>
+    <string name="tarefas_ver_concluidas">Ver concluídas (%1$d)</string>
+    <string name="tipo_aula">Aula</string>
+    <string name="tipo_avaliacao">Avaliação</string>
+    <string name="tipo_estudo">Estudo</string>
+    <string name="tipo_outro">Outro</string>
+    <string name="w_dom">D</string>
+    <string name="w_qua">Q</string>
+    <string name="w_qui">Q</string>
+    <string name="w_sab">S</string>
+    <string name="w_seg">S</string>
+    <string name="w_sex">S</string>
+    <string name="w_ter">T</string>
+    <style name="ShapeAppearanceOverlay.Locus.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="TextAppearance.Locus.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="TextAppearance.Locus.BodyBold" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Caption" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextAppearance.Locus.Display" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">42sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Headline" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Label" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextAppearance.Locus.Section" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Subtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Time" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Title" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="TextAppearance.Locus.Wordmark" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+    <style name="Theme.Locus" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_tint</item>
+        <item name="colorOnPrimaryContainer">@color/primary</item>
+        <item name="colorSecondary">@color/primary</item>
+        <item name="colorOnSecondary">@color/on_primary</item>
+        <item name="colorSurface">@color/bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceVariant">@color/surface_card</item>
+        <item name="colorOutline">@color/stroke</item>
+        <item name="colorError">@color/danger</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Locus.BottomSheetDialog</item>
+    </style>
+    <style name="ThemeOverlay.Locus.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Locus.BottomSheet</item>
+    </style>
+    <style name="Widget.Locus.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="backgroundTint">@color/bg</item>
+        <item name="itemIconTint">@color/nav_item</item>
+        <item name="itemTextColor">@color/nav_item</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.Locus.NavIndicator</item>
+        <item name="itemPaddingTop">6dp</item>
+        <item name="itemPaddingBottom">6dp</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Widget.Locus.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/bg</item>
+    </style>
+    <style name="Widget.Locus.Button.Light" parent="Widget.Locus.Button.Primary">
+        <item name="backgroundTint">@color/text_primary</item>
+    </style>
+    <style name="Widget.Locus.Button.Neutral" parent="Widget.Locus.Button.Outlined">
+        <item name="strokeColor">@color/stroke</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="iconTint">@color/primary</item>
+    </style>
+    <style name="Widget.Locus.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="iconTint">@color/primary</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">18dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.Locus.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="android:textColor">@color/on_primary</item>
+        <item name="iconTint">@color/on_primary</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">18dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.Locus.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.Locus.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/surface_card</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+    <style name="Widget.Locus.CardOutlined" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@android:color/transparent</item>
+        <item name="cardCornerRadius">14dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/stroke</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+    <style name="Widget.Locus.CheckCircle" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="android:button">@drawable/selector_check_circle</item>
+        <item name="buttonTint">@null</item>
+        <item name="android:minWidth">44dp</item>
+        <item name="android:minHeight">44dp</item>
+    </style>
+    <style name="Widget.Locus.CheckSquare" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="android:button">@drawable/selector_check_square</item>
+        <item name="buttonTint">@null</item>
+        <item name="android:minWidth">40dp</item>
+        <item name="android:minHeight">40dp</item>
+    </style>
+    <style name="Widget.Locus.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipMinHeight">34dp</item>
+        <item name="android:minHeight">34dp</item>
+        <item name="chipStartPadding">8dp</item>
+        <item name="chipEndPadding">8dp</item>
+        <item name="textStartPadding">4dp</item>
+        <item name="textEndPadding">4dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.Locus.Pill</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.Locus.LinearProgress" parent="Widget.Material3.LinearProgressIndicator">
+        <item name="trackThickness">10dp</item>
+        <item name="trackCornerRadius">5dp</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/stroke</item>
+    </style>
+    <style name="Widget.Locus.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@android:color/transparent</item>
+    </style>
+    <style name="Widget.Locus.Pill" parent="">
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">2dp</item>
+        <item name="android:paddingBottom">2dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/on_primary</item>
+    </style>
+    <style name="Widget.Locus.TextField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/field_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxBackgroundColor">@color/surface_card</item>
+        <item name="hintTextColor">@color/text_secondary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+    </style>
+    <style name="Widget.Locus.Timer" parent="Widget.Material3.CircularProgressIndicator">
+        <item name="indicatorSize">196dp</item>
+        <item name="trackThickness">10dp</item>
+        <item name="trackCornerRadius">5dp</item>
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/stroke</item>
+    </style>
+    <style name="Widget.Locus.Timer.Small">
+        <item name="indicatorSize">96dp</item>
+        <item name="trackThickness">8dp</item>
+    </style>
+    <style name="Widget.Locus.ToggleButton" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/toggle_bg</item>
+        <item name="android:textColor">@color/toggle_text</item>
+        <item name="strokeColor">@color/stroke</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

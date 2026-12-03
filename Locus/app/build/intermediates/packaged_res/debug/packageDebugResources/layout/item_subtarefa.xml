@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/Widget.Locus.CardOutlined"
+    android:layout_marginBottom="6dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:minHeight="44dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp">
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/checkSubtarefa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.CheckSquare"
+            android:contentDescription="@string/cd_concluir_subtarefa" />
+        <TextView
+            android:id="@+id/txtSubtarefa"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Locus.Body"
+            android:layout_weight="1"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="Diagrama ER" />
+        <ImageButton
+            android:id="@+id/btnEliminarSubtarefa"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            app:srcCompat="@drawable/ic_trash"
+            android:contentDescription="@string/cd_eliminar_subtarefa"
+            android:background="@null"
+            app:tint="@color/danger"
+            android:padding="9dp"
+            android:scaleType="fitCenter" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

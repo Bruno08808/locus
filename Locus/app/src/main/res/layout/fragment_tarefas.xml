@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+        <TextView
+            android:id="@+id/txtSubtitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Locus.Caption"
+            tools:text="4 pendentes" />
+        <TextView
+            android:id="@+id/txtTituloEcra"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tarefas_titulo"
+            android:textAppearance="@style/TextAppearance.Locus.Title"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="6dp" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdicionarTarefa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Primary"
+            android:text="@string/tarefas_adicionar"
+            app:icon="@drawable/ic_plus" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tarefas_ordenar"
+            android:textAppearance="@style/TextAppearance.Locus.Section"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="4dp" />
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroupOrdenar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:singleSelection="true"
+            app:selectionRequired="true"
+            app:chipSpacingHorizontal="4dp"
+            app:chipSpacingVertical="2dp">
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipMaisAntigas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.Chip"
+                android:text="@string/ord_antigas"
+                android:checkable="true" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipMaisRecentes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.Chip"
+                android:text="@string/ord_recentes"
+                android:checkable="true" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPrioCrescente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.Chip"
+                android:text="@string/ord_prio_cresc"
+                android:checkable="true" />
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipPrioDecrescente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Locus.Chip"
+                android:text="@string/ord_prio_decresc"
+                android:checkable="true"
+                android:checked="true" />
+        </com.google.android.material.chip.ChipGroup>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvTarefas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="4"
+            tools:listitem="@layout/item_tarefa"
+            android:layout_marginTop="4dp" />
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.CardOutlined"
+            android:id="@+id/cardVerConcluidas"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginTop="2dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="8dp"
+                android:minHeight="48dp">
+                <TextView
+                    android:id="@+id/txtVerConcluidas"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Locus.BodyBold"
+                    android:layout_weight="1"
+                    tools:text="Ver concluídas (3)" />
+                <ImageView
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    app:srcCompat="@drawable/ic_chevron_right"
+                    app:tint="@color/primary"
+                    android:importantForAccessibility="no" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

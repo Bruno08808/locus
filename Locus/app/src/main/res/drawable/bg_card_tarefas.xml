@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="350dp"
+    android:height="104dp"
+    android:viewportWidth="350"
+    android:viewportHeight="104">
+    <group
+        android:pivotX="344"
+        android:pivotY="52"
+        android:scaleX="0.62"
+        android:scaleY="0.62">
+        <group
+            android:pivotX="280"
+            android:pivotY="52"
+            android:rotation="-6">
+        <path
+            android:pathData="M206,26a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z"
+            android:fillColor="#FF00FFFF" />
+        <path
+            android:pathData="M210,26l3,3l6,-6"
+            android:strokeColor="#FF1E252C"
+            android:strokeWidth="2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M236,22h76a4,4 0 0 1 4,4v0a4,4 0 0 1 -4,4h-76a4,4 0 0 1 -4,-4v-0a4,4 0 0 1 4,-4z"
+            android:fillColor="#FF00FFFF"
+            android:fillAlpha="0.4" />
+        <path
+            android:pathData="M206,52a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z"
+            android:strokeColor="#FFC9D1D9"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeAlpha="0.6" />
+        <path
+            android:pathData="M236,48h92a4,4 0 0 1 4,4v0a4,4 0 0 1 -4,4h-92a4,4 0 0 1 -4,-4v-0a4,4 0 0 1 4,-4z"
+            android:fillColor="#FF5B6672"
+            android:fillAlpha="0.7" />
+        <path
+            android:pathData="M206,78a8,8 0 1,0 16,0a8,8 0 1,0 -16,0z"
+            android:strokeColor="#FFC9D1D9"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeAlpha="0.6" />
+        <path
+            android:pathData="M236,74h56a4,4 0 0 1 4,4v0a4,4 0 0 1 -4,4h-56a4,4 0 0 1 -4,-4v-0a4,4 0 0 1 4,-4z"
+            android:fillColor="#FF5B6672"
+            android:fillAlpha="0.7" />
+        </group>
+    </group>
+</vector>

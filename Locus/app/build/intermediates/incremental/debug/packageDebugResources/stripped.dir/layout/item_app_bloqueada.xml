@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:minHeight="42dp">
+    <TextView
+        android:id="@+id/txtNomeApp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Locus.BodyBold"
+        android:layout_weight="1"
+        android:maxLines="1"
+        android:ellipsize="end"
+        tools:text="Instagram" />
+    <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/switchBloquear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/cd_bloquear_app" />
+</LinearLayout>

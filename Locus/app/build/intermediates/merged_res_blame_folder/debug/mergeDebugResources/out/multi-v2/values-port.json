@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "ipsantarem.bruno.locus.app-mergeDebugResources-47:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\thoma\\.gradle\\caches\\9.6.0\\transforms\\2726f608b2b8363ffe340a92bc5ac1d6\\transformed\\appcompat-1.8.0\\res\\values-port\\values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}

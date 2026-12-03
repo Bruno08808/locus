@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logótipo provisório: substitui pelo SVG final (File > New > Vector Asset). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="112dp"
+    android:height="112dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:pathData="M16,0h32a16,16 0 0 1 16,16v32a16,16 0 0 1 -16,16h-32a16,16 0 0 1 -16,-16v-32a16,16 0 0 1 16,-16z"
+        android:fillColor="#FF00FFFF" />
+    <path
+        android:pathData="M14,32a18,18 0 1,0 36,0a18,18 0 1,0 -36,0z"
+        android:strokeColor="#FF1E252C"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeAlpha="0.25" />
+    <group
+        android:pivotX="32"
+        android:pivotY="32"
+        android:rotation="-90">
+        <path
+            android:pathData="M14,32a18,18 0 1,0 36,0a18,18 0 1,0 -36,0z"
+            android:strokeColor="#FF1E252C"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:trimPathEnd="0.74" />
+    </group>
+    <path
+        android:pathData="M23.5,33l6,6 11.5,-13"
+        android:strokeColor="#FF1E252C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

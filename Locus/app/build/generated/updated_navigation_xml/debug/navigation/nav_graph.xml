@@ -1,0 +1,169 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/nav_graph"
+app:startDestination="@id/splashFragment" >
+<fragment
+    android:id="@+id/splashFragment"
+    android:name="ipsantarem.bruno.locus.ui.splash.SplashFragment"
+    tools:layout="@layout/fragment_splash" >
+
+    <action
+        android:id="@+id/action_splash_to_inicio"
+        app:destination="@id/inicioFragment"
+        app:popUpTo="@id/splashFragment"
+        app:popUpToInclusive="true" />
+
+</fragment>
+<fragment
+    android:id="@+id/inicioFragment"
+    android:name="ipsantarem.bruno.locus.ui.inicio.InicioFragment"
+    tools:layout="@layout/fragment_inicio" />
+<fragment
+    android:id="@+id/tarefasFragment"
+    android:name="ipsantarem.bruno.locus.ui.tarefas.TarefasFragment"
+    tools:layout="@layout/fragment_tarefas" >
+
+    <action
+        android:id="@+id/action_tarefas_to_concluidas"
+        app:destination="@id/concluidasFragment" />
+    <action
+        android:id="@+id/action_tarefas_to_editarTarefa"
+        app:destination="@id/editarTarefaFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/concluidasFragment"
+    android:name="ipsantarem.bruno.locus.ui.tarefas.ConcluidasFragment"
+    tools:layout="@layout/fragment_concluidas" >
+
+    <action
+        android:id="@+id/action_concluidas_to_editarTarefa"
+        app:destination="@id/editarTarefaFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/editarTarefaFragment"
+    android:name="ipsantarem.bruno.locus.ui.tarefas.EditarTarefaFragment"
+    tools:layout="@layout/fragment_editar_tarefa" >
+
+    <argument
+        android:name="taskId"
+        android:defaultValue="-1L"
+        app:argType="long" />
+
+    <action
+        android:id="@+id/action_editarTarefa_to_confirmarEliminacao"
+        app:destination="@id/confirmarEliminacaoDialog" />
+    <action
+        android:id="@+id/action_editarTarefa_to_focusPreparar"
+        app:destination="@id/focusPrepararFragment" />
+
+</fragment>
+<dialog
+    android:id="@+id/confirmarEliminacaoDialog"
+    android:name="ipsantarem.bruno.locus.ui.tarefas.ConfirmarEliminacaoDialog"
+    tools:layout="@layout/dialog_confirmar_eliminacao" >
+
+    <argument
+        android:name="taskId"
+        android:defaultValue="-1L"
+        app:argType="long" />
+
+</dialog>
+<fragment
+    android:id="@+id/calendarioFragment"
+    android:name="ipsantarem.bruno.locus.ui.calendario.CalendarioFragment"
+    tools:layout="@layout/fragment_calendario" >
+
+    <action
+        android:id="@+id/action_calendario_to_novoEvento"
+        app:destination="@id/novoEventoFragment" />
+    <action
+        android:id="@+id/action_calendario_to_tarefasDoDia"
+        app:destination="@id/tarefasDoDiaSheet" />
+
+</fragment>
+<dialog
+    android:id="@+id/tarefasDoDiaSheet"
+    android:name="ipsantarem.bruno.locus.ui.calendario.TarefasDoDiaSheet"
+    tools:layout="@layout/sheet_tarefas_do_dia" >
+
+    <argument
+        android:name="date"
+        app:argType="string"
+        app:nullable="true" />
+
+</dialog>
+<fragment
+    android:id="@+id/novoEventoFragment"
+    android:name="ipsantarem.bruno.locus.ui.calendario.NovoEventoFragment"
+    tools:layout="@layout/fragment_novo_evento" >
+
+    <argument
+        android:name="eventId"
+        android:defaultValue="-1L"
+        app:argType="long" />
+
+</fragment>
+<fragment
+    android:id="@+id/diaFragment"
+    android:name="ipsantarem.bruno.locus.ui.dia.DiaFragment"
+    tools:layout="@layout/fragment_dia" >
+
+    <action
+        android:id="@+id/action_dia_to_adicionarDia"
+        app:destination="@id/adicionarDiaSheet" />
+
+</fragment>
+<dialog
+    android:id="@+id/adicionarDiaSheet"
+    android:name="ipsantarem.bruno.locus.ui.dia.AdicionarDiaSheet"
+    tools:layout="@layout/sheet_adicionar_dia" />
+<fragment
+    android:id="@+id/focusPrepararFragment"
+    android:name="ipsantarem.bruno.locus.ui.focus.FocusPrepararFragment"
+    tools:layout="@layout/fragment_focus_preparar" >
+
+    <argument
+        android:name="taskId"
+        android:defaultValue="-1L"
+        app:argType="long" />
+
+    <action
+        android:id="@+id/action_preparar_to_sessao"
+        app:destination="@id/focusSessaoFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/focusSessaoFragment"
+    android:name="ipsantarem.bruno.locus.ui.focus.FocusSessaoFragment"
+    tools:layout="@layout/fragment_focus_sessao" >
+
+    <action
+        android:id="@+id/action_sessao_to_fim"
+        app:destination="@id/focusFimFragment" />
+    <action
+        android:id="@+id/action_sessao_to_inicio"
+        app:destination="@id/inicioFragment"
+        app:popUpTo="@id/nav_graph" />
+
+</fragment>
+<fragment
+    android:id="@+id/focusFimFragment"
+    android:name="com.example.locus.ui.focus.FocusFimFragment"
+    tools:layout="@layout/fragment_focus_fim" >
+
+    <action
+        android:id="@+id/action_fim_to_sessao"
+        app:destination="@id/focusSessaoFragment"
+        app:popUpTo="@id/focusSessaoFragment"
+        app:popUpToInclusive="true" />
+    <action
+        android:id="@+id/action_fim_to_inicio"
+        app:destination="@id/inicioFragment"
+        app:popUpTo="@id/nav_graph" />
+
+</fragment>
+</navigation>

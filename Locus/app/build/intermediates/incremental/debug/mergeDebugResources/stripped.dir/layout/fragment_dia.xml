@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+        <TextView
+            android:id="@+id/txtData"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Locus.Caption"
+            tools:text="Terça-feira, 24 de novembro" />
+        <TextView
+            android:id="@+id/txtTituloEcra"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dia_titulo"
+            android:textAppearance="@style/TextAppearance.Locus.Title"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="6dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dia_para_hoje"
+            android:textAppearance="@style/TextAppearance.Locus.Section"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="6dp" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvItensDia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="3"
+            tools:listitem="@layout/item_item_dia" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="10dp">
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progressoDia"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/Widget.Locus.LinearProgress"
+                android:progress="33"
+                android:max="100" />
+            <TextView
+                android:id="@+id/txtProgresso"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Locus.Caption"
+                android:layout_marginStart="10dp"
+                tools:text="1/3 concluídas" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAdicionarDia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/Widget.Locus.Button.Outlined"
+            android:text="@string/dia_adicionar"
+            app:icon="@drawable/ic_plus" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dia_marcado"
+            android:textAppearance="@style/TextAppearance.Locus.Section"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="6dp" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvMarcados"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:clipToPadding="false"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            tools:itemCount="2"
+            tools:listitem="@layout/item_marcado_calendario" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

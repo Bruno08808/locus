@@ -1,0 +1,198 @@
+[
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_dia_calendario.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_dia_calendario.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_dia.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_dia.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_editar_tarefa.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_editar_tarefa.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_checklist.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_checklist.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_tarefa_concluida.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_tarefa_concluida.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_tarefas.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_tarefas.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_tarefa.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_tarefa.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_focus_sessao.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_focus_sessao.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_marcado_calendario.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_marcado_calendario.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_focus_fim.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_focus_fim.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_calendario.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_calendario.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_concluidas.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_concluidas.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_a_seguir.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_a_seguir.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\sheet_adicionar_dia.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\sheet_adicionar_dia.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_splash.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_evento.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_evento.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_subtarefa.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_subtarefa.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_evento.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_evento.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_app_bloqueada.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_app_bloqueada.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_novo_evento.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_novo_evento.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_dia_calendario.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_dia_calendario.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_focus_preparar.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_focus_preparar.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_checklist.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_checklist.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/sheet_tarefas_do_dia.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/sheet_tarefas_do_dia.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/dialog_confirmar_eliminacao.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/dialog_confirmar_eliminacao.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_editar_tarefa.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_editar_tarefa.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_tarefas.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_tarefas.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_novo_evento.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_novo_evento.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_a_seguir.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_a_seguir.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_dia.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_dia.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_focus_sessao.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_focus_sessao.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_concluidas.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_concluidas.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\sheet_tarefas_do_dia.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\sheet_tarefas_do_dia.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_inicio.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_inicio.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_focus_preparar.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_focus_preparar.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_tarefa_concluida.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_tarefa_concluida.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_focus_fim.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_focus_fim.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_marcado_calendario.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_marcado_calendario.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/fragment_inicio.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/fragment_inicio.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_subtarefa.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_subtarefa.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_calendario.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_calendario.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_tarefa.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_tarefa.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\fragment_splash.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/sheet_adicionar_dia.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/sheet_adicionar_dia.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_item_dia.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_item_dia.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\item_item_dia.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\item_item_dia.xml"
+    },
+    {
+        "merged": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-mergeDebugResources-48:\\layout\\dialog_confirmar_eliminacao.xml",
+        "source": "C:\\Users\\thoma\\.gradle\\daemon\\9.6.0\\ipsantarem.bruno.locus.app-main-51:\\layout\\dialog_confirmar_eliminacao.xml"
+    },
+    {
+        "merged": "ipsantarem.bruno.locus.app-mergeDebugResources-48:/layout/item_app_bloqueada.xml",
+        "source": "ipsantarem.bruno.locus.app-main-51:/layout/item_app_bloqueada.xml"
+    }
+]
