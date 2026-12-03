@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Paleta Locus -->
+    <color name="bg">#1E252C</color>
+    <color name="surface_card">#2D353D</color>
+    <color name="surface_card_transparent">#002D353D</color>
+    <color name="stroke">#5B6672</color>
+    <color name="stroke_soft">#995B6672</color>
+    <color name="text_primary">#F2F4F6</color>
+    <color name="text_secondary">#C9D1D9</color>
+    <color name="primary">#00FFFF</color>
+    <color name="on_primary">#1E252C</color>
+    <color name="primary_tint">#275158</color>
+    <color name="danger">#FF6B6B</color>
+    <color name="danger_tint">#24FF6B6B</color>
+    <color name="scrim">#BF0A0E12</color>
 </resources>
